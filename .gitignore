@@ -1,0 +1,6 @@
+*.csv
+*.sql
+*.DS_Store
+*.pdf
+*.docx
+.env

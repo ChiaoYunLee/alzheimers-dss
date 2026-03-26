@@ -1,0 +1,12 @@
+streamlit
+streamlit-option-menu
+pandas
+numpy
+matplotlib
+seaborn
+altair
+scipy
+scikit-learn
+psycopg2-binary
+jupyter
+python-dotenv
